@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado do Cadastro</title>
+    <style>
+        /* Estilo Básico para melhor visualização */
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        ul { list-style-type: none; padding: 0; }
+        li { margin-bottom: 10px; }
+        a { color: #007bff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <h1>✅ Livro Cadastrado com Sucesso!</h1>
+    
+    <h2>Detalhes do Livro:</h2>
+    <ul>
+        <li><strong>ID de Registro:</strong> {{ livro.id }}</li>
+        <li><strong>Título:</strong> {{ livro.titulo }}</li>
+        <li><strong>Autor:</strong> {{ livro.autor }}</li>
+        <li><strong>ISBN:</strong> {{ livro.isbn }}</li>
+        <li><strong>Data de Cadastro:</strong> {{ livro.data_cadastro|date:"d/m/Y H:i" }}</li>
+    </ul>
+    
+    <p><a href="{% url 'cadastrar_livro' %}">Cadastrar outro livro</a></p>
+</body>
+</html>
